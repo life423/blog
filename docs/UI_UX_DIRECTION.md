@@ -1,5 +1,12 @@
 # UI/UX research and blog direction
 
+## Featured cover image fit
+
+The user rejected the orange bars above and below the PokéScout screenshot.
+Featured photos and article cover images must follow their natural proportions
+so the full image fills its frame without exposing an orange background strip.
+Keep the existing corner accent and the separate portrait cover presentation.
+
 ## November 21 article-cover correction
 
 The user rejected reusing the earlier Ascend Avoid desktop screenshot for the

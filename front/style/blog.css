@@ -71,6 +71,7 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -.035em; }
 .art-frame { background: var(--brand-gray-100); border-radius: var(--radius-small); overflow: hidden; }
 .art-frame img { width: 100%; aspect-ratio: 2; object-fit: contain; }
 .art-frame--feature { position: relative; background: var(--accent); border-radius: var(--radius-small) 4px 0 4px; }
+.art-frame--feature img { aspect-ratio: auto; }
 @supports (clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%)) {
     .art-frame--feature { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 25px), calc(100% - 25px) 100%, 0 100%); }
     .art-frame--feature :is(img, .cuda-illustration) { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 36px), calc(100% - 36px) 100%, 0 100%); }
